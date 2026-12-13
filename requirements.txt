@@ -10,7 +10,7 @@
 #   pip install -r requirements.txt
 
 # --- optimizer core ---
-mlflow==3.17.2          # prompt registry + optimize_prompts + LLM judges
+mlflow==3.18.1          # prompt registry + optimize_prompts + LLM judges
 gepa==0.1.4             # the reflective prompt optimizer behind GepaPromptOptimizer
 openai==2.53.0          # task-model client (used by llm_endpoint)
 tiktoken==0.13.0        # token counting for the cost model
@@ -26,7 +26,7 @@ litellm==1.108.3
 tenacity==9.1.4
 
 # --- web app (Django). Omit if you only run the library / CLI examples. ---
-django==5.2.17
+django==5.2.20
 gunicorn==23.0.0        # WSGI server for the Docker/Railway image
 whitenoise==6.12.0     # static assets served in-process; no separate web server
 
